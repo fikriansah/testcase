@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "MacBook Pro M3",
+    "description": "Laptop Apple dengan chip M3 dan layar Liquid Retina XDR 14 inci",
+    "price": 27999000,
+    "category": "Laptop",
+    "stock": 15,
+    "rating": 4.8,
+    "image": "/images/macbook-pro.jpg",
+    "brand": "Apple",
+    "features": ["Chip M3", "16GB RAM", "512GB SSD", "macOS"]
+  },
+  {
+    "id": 2,
+    "name": "iPhone 15 Pro",
+    "description": "Smartphone flagship Apple dengan kamera 48MP dan titanium body",
+    "price": 19999000,
+    "category": "Smartphone",
+    "stock": 32,
+    "rating": 4.7,
+    "image": "/images/iphone-15.jpg",
+    "brand": "Apple",
+    "features": ["A17 Pro", "48MP Kamera", "Titanium", "5G"]
+  },
+  {
+    "id": 3,
+    "name": "Samsung Galaxy S24 Ultra",
+    "description": "Smartphone Android premium dengan S Pen dan kamera 200MP",
+    "price": 21999000,
+    "category": "Smartphone",
+    "stock": 28,
+    "rating": 4.6,
+    "image": "/images/galaxy-s24.jpg",
+    "brand": "Samsung",
+    "features": ["Snapdragon 8 Gen 3", "200MP Kamera", "S Pen", "AI Features"]
+  },
+  {
+    "id": 4,
+    "name": "Dell XPS 13",
+    "description": "Laptop ultrabook dengan InfinityEdge display dan processor Intel Core i7",
+    "price": 18999000,
+    "category": "Laptop",
+    "stock": 22,
+    "rating": 4.5,
+    "image": "/images/dell-xps.jpg",
+    "brand": "Dell",
+    "features": ["Intel Core i7", "16GB RAM", "1TB SSD", "Windows 11"]
+  },
+  {
+    "id": 5,
+    "name": "Sony WH-1000XM5",
+    "description": "Headphone wireless dengan noise cancellation terbaik di kelasnya",
+    "price": 4999000,
+    "category": "Headphone",
+    "stock": 45,
+    "rating": 4.9,
+    "image": "/images/sony-xm5.jpg",
+    "brand": "Sony",
+    "features": ["Noise Cancelling", "30h Battery", "Hi-Res Audio", "Touch Control"]
+  },
+  {
+    "id": 6,
+    "name": "Apple Watch Series 9",
+    "description": "Smartwatch dengan chip S9 dan fitur Double Tap gesture control",
+    "price": 8999000,
+    "category": "Smartwatch",
+    "stock": 38,
+    "rating": 4.7,
+    "image": "/images/apple-watch.jpg",
+    "brand": "Apple",
+    "features": ["S9 Chip", "Double Tap", "ECG", "GPS"]
+  },
+  {
+    "id": 7,
+    "name": "Logitech MX Master 3S",
+    "description": "Mouse ergonomis untuk produktivitas dengan scrolling MagSpeed",
+    "price": 1499000,
+    "category": "Accessories",
+    "stock": 67,
+    "rating": 4.8,
+    "image": "/images/mx-master.jpg",
+    "brand": "Logitech",
+    "features": ["Ergonomic", "8000 DPI", "70 Days Battery", "Multi-Device"]
+  },
+  {
+    "id": 8,
+    "name": "iPad Pro M2",
+    "description": "Tablet profesional dengan chip M2 dan layar Liquid Retina XDR",
+    "price": 17999000,
+    "category": "Tablet",
+    "stock": 19,
+    "rating": 4.7,
+    "image": "/images/ipad-pro.jpg",
+    "brand": "Apple",
+    "features": ["Chip M2", "12.9-inch XDR", "Face ID", "ProMotion"]
+  },
+  {
+    "id": 9,
+    "name": "ASUS ROG Zephyrus G14",
+    "description": "Laptop gaming compact dengan GPU RTX 4060 dan processor AMD Ryzen 9",
+    "price": 24999000,
+    "category": "Gaming Laptop",
+    "stock": 12,
+    "rating": 4.6,
+    "image": "/images/rog-g14.jpg",
+    "brand": "ASUS",
+    "features": ["RTX 4060", "AMD Ryzen 9", "32GB RAM", "AniMe Matrix"]
+  },
+  {
+    "id": 10,
+    "name": "Google Pixel 8 Pro",
+    "description": "Smartphone dengan Tensor G3 chip dan kamera AI-powered",
+    "price": 15999000,
+    "category": "Smartphone",
+    "stock": 25,
+    "rating": 4.5,
+    "image": "/images/pixel-8.jpg",
+    "brand": "Google",
+    "features": ["Tensor G3", "AI Camera", "7 Years Update", "Face Unlock"]
+  }
+]
